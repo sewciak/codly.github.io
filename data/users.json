@@ -1,0 +1,17 @@
+{
+  "contributors": [
+    {
+      "id": "62fd0a4b-25a2-4fe9-8675-6a759e22f513",
+      "username": "Szatu",
+      "displayName": "Szatu",
+      "passwordHash": "d392fd8b2e0ad89a0150be2277c19e06:6cf80ce6269da002f587524a45a464150292dacaf59093b3280a89e9a15fe0fc0dfa6ec6dc0be16bbc7a75aa6d3c583a1adbe022bc8d1329cabe4642e717fa77",
+      "avatarUrl": null,
+      "isActive": true,
+      "createdAt": "2026-11-29T20:31:04.576Z"
+    }
+  ],
+  "ownerProfile": {
+    "displayName": "sewciu",
+    "avatarUrl": "/uploads/a1ea3f81-96db-4d67-971b-b9e446209863.jpg"
+  }
+}

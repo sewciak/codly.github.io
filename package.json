@@ -1,0 +1,32 @@
+{
+  "name": "codly-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k \"tsx watch server.ts\" \"vite\"",
+    "build": "vue-tsc --noEmit && vite build",
+    "start": "tsx server.ts",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "mongodb": "^6.22.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "vue": "^3.5.22"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12",
+    "vue-tsc": "^3.1.2"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
